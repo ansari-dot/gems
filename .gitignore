@@ -1,0 +1,74 @@
+# =========================
+# Node & Backend
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# =========================
+# Build Outputs
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Next.js
+# =========================
+.next/
+.next/cache/
+
+# =========================
+# React / Vite
+# =========================
+.vite/
+.eslintcache
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Testing
+# =========================
+coverage/
+
+# =========================
+# Database
+# =========================
+mongodb-data/
+dump/
+
+# =========================
+# Uploads (Optional)
+# =========================
+uploads/
+public/uploads/
+
+# =========================
+# Vercel
+# =========================
+.vercel
